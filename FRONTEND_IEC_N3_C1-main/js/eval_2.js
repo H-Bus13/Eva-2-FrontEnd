@@ -50,15 +50,15 @@ if (campoRut.value.trim() === '') {
     campoRut.classList.add('is-valid');
 }
 
-    // 4. Validar Fecha de Nacimiento
-    if (campoFechaNacimiento.value === '') {
-        campoFechaNacimiento.classList.remove('is-valid');
-        campoFechaNacimiento.classList.add('is-invalid');
-        formularioValido = false;
-    } else {
-        campoFechaNacimiento.classList.remove('is-invalid');
-        campoFechaNacimiento.classList.add('is-valid');
-    }
+    // // 4. Validar Fecha de Nacimiento
+    // if (campoFechaNacimiento.value === '') {
+    //     campoFechaNacimiento.classList.remove('is-valid');
+    //     campoFechaNacimiento.classList.add('is-invalid');
+    //     formularioValido = false;
+    // } else {
+    //     campoFechaNacimiento.classList.remove('is-invalid');
+    //     campoFechaNacimiento.classList.add('is-valid');
+    // }
 
     // 5. Validar Email con diferentes mensajes
 if (campoEmail.value.trim() === '') {
